@@ -1,0 +1,7 @@
+PyYAML
+ultralytics
+tensorboard
+opencv-python
+scikit-learn
+seaborn
+tqdm

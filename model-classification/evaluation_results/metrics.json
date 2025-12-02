@@ -1,0 +1,9 @@
+{
+    "top1_accuracy": 0.9829268292682927,
+    "top5_accuracy": 1.0,
+    "per_class_accuracy": {
+        "Amarok": 1.0,
+        "Fox": 0.9666666666666667,
+        "Golf": 0.9866666666666667
+    }
+}
