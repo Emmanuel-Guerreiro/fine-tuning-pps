@@ -10,12 +10,12 @@ from datetime import datetime
 # -----------------------------
 # HARD-CODED CONFIG
 # -----------------------------
-BASE_DIR = "/Users/emma/facultad/pps/fine-tuning/datasets/model-classification-2-big"                                 # Base directory containing data.yaml, train/, val/, test/
+BASE_DIR = "/Users/emma/facultad/pps/fine-tuning/datasets/DVM_MARCACOLOR"
 MODEL_WEIGHTS = "yolo11n-cls.pt"             # YOLOv11 classification weights
 EPOCHS = 15
 BATCH_SIZE = 32
 PROJECT_NAME = "yolo11_cls_finetune"
-RUN_NAME = f"model-classification-2-big-{datetime.now().strftime('%Y-%m-%d-%H-%M-%S')}"
+RUN_NAME = f"DVM_MARCACOLOR-{datetime.now().strftime('%Y-%m-%d-%H-%M-%S')}"
 
 # -----------------------------
 # IMAGE SIZE EXTRACTION
