@@ -1,3 +1,40 @@
+"""
+Dataset Reordering Script
+
+This script reorganizes a nested dataset structure into a clean, flat structure.
+It copies all .jpg images from an arbitrarily nested folder hierarchy into a
+standardized Brand/Model/*.jpg structure.
+
+Input structure (arbitrary nesting):
+    source/
+        Brand1/
+            Model1/
+                [nested folders]/
+                    image1.jpg
+                    image2.jpg
+                ...
+        Brand2/
+            Model2/
+                ...
+
+Output structure (flat):
+    destination/
+        Brand1/
+            Model1/
+                image1.jpg
+                image2.jpg
+                ...
+        Brand2/
+            Model2/
+                ...
+
+The script:
+1. Walks through the source directory structure
+2. For each Brand/Model combination, collects all .jpg images from nested subdirectories
+3. Copies images to a flat Brand/Model/ structure
+4. Handles filename collisions by appending indices
+"""
+
 import os
 import shutil
 

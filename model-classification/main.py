@@ -5,16 +5,17 @@ import webbrowser
 import os
 import cv2
 import glob
+from datetime import datetime
 
 # -----------------------------
 # HARD-CODED CONFIG
 # -----------------------------
-BASE_DIR = "/Users/emma/facultad/pps/fine-tuning/datasets/model-classification"                                 # Base directory containing data.yaml, train/, val/, test/
+BASE_DIR = "/Users/emma/facultad/pps/fine-tuning/datasets/model-classification-2-big"                                 # Base directory containing data.yaml, train/, val/, test/
 MODEL_WEIGHTS = "yolo11n-cls.pt"             # YOLOv11 classification weights
-EPOCHS = 50
+EPOCHS = 15
 BATCH_SIZE = 32
 PROJECT_NAME = "yolo11_cls_finetune"
-RUN_NAME = "run1"
+RUN_NAME = f"model-classification-2-big-{datetime.now().strftime('%Y-%m-%d-%H-%M-%S')}"
 
 # -----------------------------
 # IMAGE SIZE EXTRACTION
